@@ -1,0 +1,397 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3600 400" width="3600" height="400">
+  <defs>
+    <!-- Smooth cylindrical pillar shading -->
+    <linearGradient id="pillarNavy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="35%" stop-color="#131a36"/>
+      <stop offset="75%" stop-color="#0d1329"/>
+      <stop offset="100%" stop-color="#04060e"/>
+    </linearGradient>
+    <linearGradient id="pillarOlive" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#303614"/>
+      <stop offset="35%" stop-color="#5a6328"/>
+      <stop offset="75%" stop-color="#474f1f"/>
+      <stop offset="100%" stop-color="#272c10"/>
+    </linearGradient>
+    <linearGradient id="pillarBrown" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#260f0c"/>
+      <stop offset="35%" stop-color="#5c251d"/>
+      <stop offset="75%" stop-color="#471b15"/>
+      <stop offset="100%" stop-color="#1f0c09"/>
+    </linearGradient>
+    <linearGradient id="pillarRoyalBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#060d2b"/>
+      <stop offset="35%" stop-color="#162b70"/>
+      <stop offset="75%" stop-color="#102057"/>
+      <stop offset="100%" stop-color="#050a21"/>
+    </linearGradient>
+
+    <!-- Dark hallway fade gradients (seamless at opening, dim inside) -->
+    <linearGradient id="hallWallDarkL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3f4a40"/>
+      <stop offset="100%" stop-color="#202621"/>
+    </linearGradient>
+    <linearGradient id="hallWallDarkR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#3d473e"/>
+      <stop offset="100%" stop-color="#1b211c"/>
+    </linearGradient>
+    <linearGradient id="hallCeilDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#283029"/>
+      <stop offset="100%" stop-color="#121713"/>
+    </linearGradient>
+    <linearGradient id="hallFloorDark" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#3a5248"/>
+      <stop offset="65%" stop-color="#24332d"/>
+      <stop offset="100%" stop-color="#161f1b"/>
+    </linearGradient>
+    <linearGradient id="hallBaseDarkL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#164047"/>
+      <stop offset="100%" stop-color="#0d2428"/>
+    </linearGradient>
+    <linearGradient id="hallBaseDarkR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#164047"/>
+      <stop offset="100%" stop-color="#0d2428"/>
+    </linearGradient>
+    <!-- Soft shadow veil over interior of hallway so door & window stay subtly visible -->
+    <linearGradient id="hallShadowVeil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== WALL COLOR SECTIONS ==================== -->
+  <rect x="0" y="0" width="260" height="296" fill="#4f5d50"/>
+  <rect x="338" y="0" width="722" height="296" fill="#6e5411"/>
+  <rect x="1126" y="0" width="634" height="296" fill="#5a685b"/>
+  <rect x="1814" y="0" width="656" height="296" fill="#5a685b"/>
+  <rect x="2536" y="0" width="674" height="296" fill="#693d1f"/>
+  <rect x="3288" y="0" width="312" height="296" fill="#525e52"/>
+
+  <!-- Dark top shadow band under ceiling -->
+  <rect x="0" y="6" width="3600" height="22" fill="#000000" opacity="0.24"/>
+
+  <!-- ==================== CEILING & FLAT LIGHT TABS ==================== -->
+  <rect x="0" y="0" width="3600" height="6" fill="#121614"/>
+  <g fill="#575c5a" stroke="#181c1a" stroke-width="2">
+    <rect x="110" y="0" width="54" height="12"/>
+    <rect x="640" y="0" width="54" height="12"/>
+    <rect x="1220" y="0" width="54" height="12"/>
+    <rect x="1760" y="0" width="54" height="12"/>
+    <rect x="2280" y="0" width="54" height="12"/>
+    <rect x="2860" y="0" width="54" height="12"/>
+    <rect x="3382" y="0" width="54" height="12"/>
+  </g>
+
+  <!-- ==================== UNIFIED BASEBOARD & FLOOR ==================== -->
+  <rect x="0" y="296" width="3600" height="9" fill="#164047"/>
+  <rect x="0" y="305" width="3600" height="95" fill="#3a5248"/>
+  <g stroke="#466156" stroke-width="1.5" opacity="0.5">
+    <line x1="150" y1="400" x2="205" y2="305"/>
+    <line x1="560" y1="400" x2="590" y2="305"/>
+    <line x1="980" y1="400" x2="995" y2="305"/>
+    <line x1="1400" y1="400" x2="1405" y2="305"/>
+    <line x1="1820" y1="400" x2="1815" y2="305"/>
+    <line x1="2240" y1="400" x2="2225" y2="305"/>
+    <line x1="2660" y1="400" x2="2635" y2="305"/>
+    <line x1="3080" y1="400" x2="3045" y2="305"/>
+    <line x1="3460" y1="400" x2="3415" y2="305"/>
+  </g>
+
+  <!-- ==================== 1. FAR LEFT TEAL DOUBLE DOORS ==================== -->
+  <g>
+    <rect x="48" y="76" width="164" height="229" fill="#153e46"/>
+    <rect x="58" y="86" width="70" height="219" fill="#1f5a65"/>
+    <rect x="132" y="86" width="70" height="219" fill="#1f5a65"/>
+    <rect x="78" y="114" width="30" height="44" fill="#1f2325"/>
+    <rect x="152" y="114" width="30" height="44" fill="#1f2325"/>
+    <rect x="58" y="216" width="144" height="11" fill="#5e6568"/>
+  </g>
+
+  <!-- ==================== DARK NAVY PILLAR ==================== -->
+  <rect x="260" y="6" width="78" height="299" fill="url(#pillarNavy)"/>
+
+  <!-- ==================== 2. YELLOW GALLERY WALL (paintings + easels) ==================== -->
+  <g>
+    <rect x="380" y="102" width="56" height="62" fill="#1a2433"/>
+    <rect x="390" y="114" width="36" height="26" fill="#32465e"/>
+
+    <rect x="462" y="108" width="54" height="56" fill="#292421"/>
+    <rect x="470" y="118" width="38" height="22" fill="#4f3b31"/>
+
+    <rect x="542" y="86" width="54" height="72" fill="#334c54"/>
+    <rect x="552" y="98" width="34" height="36" fill="#635a38"/>
+
+    <rect x="622" y="102" width="60" height="58" fill="#471d1b"/>
+    <rect x="632" y="112" width="40" height="22" fill="#6b3226"/>
+
+    <rect x="708" y="84" width="52" height="72" fill="#2e2a20"/>
+    <rect x="718" y="96" width="32" height="36" fill="#6e5a3b"/>
+
+    <rect x="786" y="102" width="62" height="58" fill="#222526"/>
+    <rect x="796" y="114" width="42" height="26" fill="#453e38"/>
+
+    <rect x="874" y="76" width="52" height="40" fill="#3d3826"/>
+    <rect x="874" y="128" width="52" height="44" fill="#4f2920"/>
+
+    <rect x="952" y="84" width="46" height="42" fill="#362c22"/>
+    <rect x="952" y="138" width="46" height="36" fill="#4f4331"/>
+  </g>
+
+  <!-- 7 Wooden A-Frame Easels -->
+  <g>
+    <line x1="392" y1="246" x2="382" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <line x1="422" y1="246" x2="432" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <rect x="382" y="176" width="54" height="72" fill="#23282e"/>
+    <rect x="390" y="188" width="38" height="26" fill="#5b6670"/>
+
+    <line x1="482" y1="246" x2="472" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <line x1="512" y1="246" x2="522" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <rect x="472" y="176" width="54" height="72" fill="#382d26"/>
+    <rect x="480" y="188" width="38" height="26" fill="#635346"/>
+
+    <line x1="572" y1="246" x2="562" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <line x1="602" y1="246" x2="612" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <rect x="562" y="176" width="54" height="72" fill="#212423"/>
+    <rect x="570" y="188" width="38" height="28" fill="#4f483e"/>
+
+    <line x1="662" y1="246" x2="652" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <line x1="692" y1="246" x2="702" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <rect x="652" y="176" width="54" height="72" fill="#332c22"/>
+    <rect x="660" y="188" width="38" height="32" fill="#5c4932"/>
+
+    <line x1="752" y1="246" x2="742" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <line x1="782" y1="246" x2="792" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <rect x="742" y="176" width="54" height="72" fill="#382522"/>
+    <rect x="750" y="188" width="38" height="26" fill="#69463c"/>
+
+    <line x1="842" y1="246" x2="832" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <line x1="872" y1="246" x2="882" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <rect x="832" y="176" width="54" height="72" fill="#7c807a"/>
+    <rect x="842" y="192" width="34" height="32" fill="#3b403e"/>
+
+    <line x1="932" y1="246" x2="922" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <line x1="962" y1="246" x2="972" y2="305" stroke="#4f341b" stroke-width="4.5"/>
+    <rect x="922" y="176" width="54" height="72" fill="#7c807a"/>
+    <rect x="932" y="192" width="34" height="26" fill="#6b2e26"/>
+  </g>
+
+  <!-- ==================== OLIVE-YELLOW PILLAR ==================== -->
+  <rect x="1060" y="6" width="66" height="299" fill="url(#pillarOlive)"/>
+
+  <!-- ==================== 3. LEFT GLASS / DOOR BAY ==================== -->
+  <g>
+    <rect x="1162" y="72" width="290" height="96" fill="#153e46"/>
+    <rect x="1174" y="82" width="84" height="76" fill="#1f2423"/>
+    <rect x="1265" y="82" width="84" height="76" fill="#1f2423"/>
+    <rect x="1356" y="82" width="84" height="76" fill="#1f2423"/>
+  </g>
+
+  <!-- Bench 1 -->
+  <g>
+    <rect x="1170" y="212" width="148" height="40" fill="#4f1419"/>
+    <rect x="1166" y="248" width="156" height="16" fill="#401014"/>
+    <rect x="1160" y="246" width="9" height="59" fill="#7b7e79"/>
+    <rect x="1319" y="246" width="9" height="59" fill="#7b7e79"/>
+    <rect x="1214" y="264" width="8" height="41" fill="#7b7e79"/>
+    <rect x="1268" y="264" width="8" height="41" fill="#7b7e79"/>
+    <rect x="1160" y="258" width="168" height="9" fill="#7b7e79"/>
+    <rect x="1160" y="282" width="168" height="6" fill="#70736e"/>
+  </g>
+
+  <!-- Bench 2 -->
+  <g>
+    <rect x="1358" y="208" width="84" height="44" fill="#4f1419"/>
+    <rect x="1354" y="248" width="92" height="16" fill="#401014"/>
+    <rect x="1348" y="246" width="9" height="59" fill="#7b7e79"/>
+    <rect x="1443" y="246" width="9" height="59" fill="#7b7e79"/>
+    <rect x="1396" y="264" width="8" height="41" fill="#7b7e79"/>
+    <rect x="1348" y="258" width="104" height="9" fill="#7b7e79"/>
+    <rect x="1348" y="282" width="104" height="6" fill="#70736e"/>
+  </g>
+
+  <!-- Vent & Left teal glass double doors -->
+  <rect x="1488" y="32" width="136" height="22" fill="#474f49"/>
+  <rect x="1546" y="39" width="20" height="8" fill="#215e42"/>
+  <g>
+    <rect x="1482" y="68" width="148" height="237" fill="#153e46"/>
+    <rect x="1492" y="78" width="62" height="227" fill="#1f5a65"/>
+    <rect x="1558" y="78" width="62" height="227" fill="#1f5a65"/>
+    <rect x="1502" y="92" width="42" height="88" fill="#1f2423"/>
+    <rect x="1568" y="92" width="42" height="88" fill="#1f2423"/>
+    <rect x="1492" y="192" width="128" height="9" fill="#5e6568"/>
+  </g>
+
+  <!-- 1-pane window & tiny sign -->
+  <rect x="1654" y="72" width="84" height="96" fill="#153e46"/>
+  <rect x="1664" y="82" width="64" height="76" fill="#1f2423"/>
+  <rect x="1658" y="182" width="26" height="15" fill="#7a7d79"/>
+  <rect x="1661" y="186" width="20" height="7" fill="#6b2323"/>
+
+  <!-- ==================== TRICOLOR BLUE-WHITE-RED PILLAR ==================== -->
+  <g>
+    <rect x="1760" y="6" width="18" height="299" fill="#14256e"/>
+    <rect x="1778" y="6" width="18" height="299" fill="#8b8f8c"/>
+    <rect x="1796" y="6" width="18" height="299" fill="#751717"/>
+  </g>
+
+  <!-- ==================== 4. RIGHT GLASS / DOOR BAY ==================== -->
+  <rect x="1842" y="72" width="94" height="96" fill="#153e46"/>
+  <rect x="1852" y="82" width="74" height="76" fill="#1f2423"/>
+
+  <!-- Silver trash can -->
+  <g>
+    <rect x="1862" y="232" width="56" height="73" fill="#5a5f5d"/>
+    <rect x="1858" y="226" width="64" height="8" fill="#3e4240"/>
+    <rect x="1874" y="246" width="4" height="44" fill="#3e4240"/>
+    <rect x="1888" y="246" width="4" height="44" fill="#3e4240"/>
+    <rect x="1902" y="246" width="4" height="44" fill="#3e4240"/>
+  </g>
+
+  <!-- Vent & Right teal glass double doors -->
+  <rect x="1966" y="32" width="136" height="22" fill="#474f49"/>
+  <rect x="2024" y="39" width="20" height="8" fill="#215e42"/>
+  <g>
+    <rect x="1960" y="68" width="148" height="237" fill="#153e46"/>
+    <rect x="1970" y="78" width="62" height="227" fill="#1f5a65"/>
+    <rect x="2036" y="78" width="62" height="227" fill="#1f5a65"/>
+    <rect x="1980" y="92" width="42" height="88" fill="#1f2423"/>
+    <rect x="2046" y="92" width="42" height="88" fill="#1f2423"/>
+    <rect x="1970" y="192" width="128" height="9" fill="#5e6568"/>
+  </g>
+
+  <!-- Tiny sign & 3-pane window -->
+  <rect x="2126" y="182" width="26" height="15" fill="#7a7d79"/>
+  <rect x="2129" y="186" width="20" height="7" fill="#6b2323"/>
+  <g>
+    <rect x="2132" y="72" width="306" height="96" fill="#153e46"/>
+    <rect x="2144" y="82" width="89" height="76" fill="#1f2423"/>
+    <rect x="2240" y="82" width="89" height="76" fill="#1f2423"/>
+    <rect x="2336" y="82" width="90" height="76" fill="#1f2423"/>
+  </g>
+
+  <!-- Bench 3 -->
+  <g>
+    <rect x="2202" y="206" width="172" height="46" fill="#4f1419"/>
+    <rect x="2198" y="248" width="180" height="16" fill="#401014"/>
+    <rect x="2192" y="246" width="9" height="59" fill="#7b7e79"/>
+    <rect x="2375" y="246" width="9" height="59" fill="#7b7e79"/>
+    <rect x="2250" y="264" width="8" height="41" fill="#7b7e79"/>
+    <rect x="2318" y="264" width="8" height="41" fill="#7b7e79"/>
+    <rect x="2192" y="258" width="192" height="9" fill="#7b7e79"/>
+    <rect x="2192" y="282" width="192" height="6" fill="#70736e"/>
+  </g>
+
+  <!-- ==================== DARK BROWN PILLAR ==================== -->
+  <rect x="2470" y="6" width="66" height="299" fill="url(#pillarBrown)"/>
+
+  <!-- ==================== 5. ORANGE GALLERY WALL ==================== -->
+  <g>
+    <rect x="2578" y="98" width="56" height="54" fill="#4d4430"/>
+    <rect x="2588" y="108" width="36" height="26" fill="#786c4d"/>
+
+    <rect x="2660" y="82" width="48" height="68" fill="#2c332d"/>
+    <rect x="2668" y="94" width="32" height="34" fill="#6b5c3c"/>
+
+    <rect x="2736" y="60" width="58" height="42" fill="#242733"/>
+    <rect x="2738" y="116" width="50" height="42" fill="#3a4a3a"/>
+
+    <rect x="2818" y="82" width="46" height="64" fill="#4d2420"/>
+    <rect x="2826" y="96" width="30" height="30" fill="#6e5638"/>
+
+    <rect x="2894" y="68" width="60" height="66" fill="#2c3b47"/>
+    <rect x="2904" y="82" width="40" height="30" fill="#4a5e6b"/>
+
+    <rect x="2982" y="54" width="54" height="44" fill="#29242e"/>
+    <rect x="2984" y="112" width="54" height="48" fill="#38402e"/>
+
+    <rect x="3064" y="48" width="60" height="36" fill="#4a5244"/>
+    <rect x="3072" y="118" width="52" height="76" fill="#24211e"/>
+    <rect x="3082" y="132" width="32" height="38" fill="#52463a"/>
+
+    <rect x="3150" y="94" width="44" height="52" fill="#362826"/>
+  </g>
+
+  <!-- ==================== DARK ROYAL-BLUE PILLAR ==================== -->
+  <rect x="3210" y="6" width="78" height="299" fill="url(#pillarRoyalBlue)"/>
+
+  <!-- ==================== 6. DARK RECEDING HALLWAY (with subtle doors & window) ==================== -->
+  <g id="rightHallway">
+    <!-- Ceiling soffit -->
+    <polygon points="3288,34 3568,34 3494,92 3376,92" fill="url(#hallCeilDark)"/>
+
+    <!-- Back wall inside hallway -->
+    <rect x="3376" y="92" width="118" height="158" fill="#2a322b"/>
+    <!-- Slightly visible 3-pane teal window on back wall -->
+    <g opacity="0.68">
+      <rect x="3384" y="128" width="68" height="46" fill="#13383f"/>
+      <rect x="3389" y="133" width="17" height="36" fill="#171d1c"/>
+      <rect x="3409" y="133" width="17" height="36" fill="#171d1c"/>
+      <rect x="3429" y="133" width="18" height="36" fill="#171d1c"/>
+    </g>
+    <!-- Slightly visible single teal door on back wall -->
+    <g opacity="0.68">
+      <rect x="3458" y="128" width="30" height="122" fill="#12343a"/>
+      <rect x="3462" y="132" width="22" height="118" fill="#1a4c56"/>
+      <rect x="3467" y="144" width="12" height="18" fill="#171c1d"/>
+      <rect x="3464" y="198" width="5" height="3" fill="#4f5658"/>
+    </g>
+
+    <!-- Left angled hallway wall (with half-door + double door from your SVG) -->
+    <polygon points="3288,34 3376,92 3376,250 3288,305" fill="url(#hallWallDarkL)"/>
+
+    <!-- 1. Closed half-sized teal door in perspective on left wall -->
+    <g opacity="0.82">
+      <!-- Dark doorway opening above half door -->
+      <polygon points="3295,112 3318,119 3318,198 3295,201" fill="#131715"/>
+      <!-- Closed half-sized teal door -->
+      <polygon points="3295,201 3318,198 3318,286 3295,301" fill="#1b505a"/>
+      <line x1="3295" y1="201" x2="3318" y2="198" stroke="#103238" stroke-width="2"/>
+    </g>
+
+    <!-- 2. Teal double doors with windows (and subtle stairs/rail) on left wall -->
+    <g opacity="0.82">
+      <!-- Outer frame -->
+      <polygon points="3324,114 3369,129 3369,255 3324,283" fill="#12353c"/>
+      <!-- Leaves -->
+      <polygon points="3326,118 3367,131 3367,254 3326,281" fill="#1c525c"/>
+      <!-- Center vertical seam -->
+      <line x1="3346" y1="124" x2="3346" y2="268" stroke="#0c2226" stroke-width="1.5"/>
+      <!-- Left window with subtle stair bars + vertical brown rail -->
+      <polygon points="3329,148 3342,150 3342,194 3329,196" fill="#2d3029"/>
+      <g fill="#23434a">
+        <rect x="3335" y="154" width="6" height="4"/>
+        <rect x="3335" y="162" width="6" height="4"/>
+        <rect x="3335" y="170" width="6" height="4"/>
+        <rect x="3335" y="178" width="6" height="4"/>
+        <rect x="3335" y="186" width="6" height="4"/>
+      </g>
+      <line x1="3332" y1="149" x2="3332" y2="195" stroke="#4f251b" stroke-width="2"/>
+      <!-- Right window with diagonal brown rail -->
+      <polygon points="3350,151 3363,153 3363,192 3350,193" fill="#2d3029"/>
+      <line x1="3351" y1="162" x2="3360" y2="192" stroke="#4f251b" stroke-width="2"/>
+      <!-- Grey push bar & bottom kick strip -->
+      <polygon points="3326,215 3367,205 3367,217 3326,230" fill="#4f5658"/>
+      <polygon points="3326,269 3367,245 3367,254 3326,281" fill="#454b4d"/>
+    </g>
+
+    <!-- Right angled hallway wall -->
+    <polygon points="3568,34 3494,92 3494,250 3568,305" fill="url(#hallWallDarkR)"/>
+
+    <!-- Floor seamlessly connecting to main atrium floor (#3a5248) -->
+    <polygon points="3288,305 3568,305 3494,250 3376,250" fill="url(#hallFloorDark)"/>
+
+    <!-- Receding teal baseboards -->
+    <polygon points="3288,296 3376,244 3376,250 3288,305" fill="url(#hallBaseDarkL)"/>
+    <polygon points="3568,296 3494,244 3494,250 3568,305" fill="url(#hallBaseDarkR)"/>
+    <rect x="3376" y="244" width="118" height="6" fill="#0f2c31"/>
+
+    <!-- Soft dark shadow veil over whole opening so it stays dark & atmospheric -->
+    <polygon points="3288,34 3568,34 3568,305 3288,305" fill="url(#hallShadowVeil)" pointer-events="none"/>
+
+    <!-- Crisp opening edge frame lines -->
+    <line x1="3288" y1="34" x2="3568" y2="34" stroke="#1e241f" stroke-width="2"/>
+    <line x1="3288" y1="34" x2="3288" y2="305" stroke="#1e241f" stroke-width="2"/>
+    <line x1="3568" y1="34" x2="3568" y2="305" stroke="#1e241f" stroke-width="2"/>
+  </g>
+</svg>

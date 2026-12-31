@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 300" width="1350" height="300">
+  <defs>
+    <!-- Flat Left Locker Door (80 x 34.5) - no shine -->
+    <g id="lockL">
+      <rect width="80" height="34.5" fill="#656d65" stroke="#3f463f" stroke-width="1"/>
+      <rect x="8" y="12" width="4" height="10" fill="#444b44"/>
+      <rect x="56" y="21" width="14" height="1.5" fill="#3c433c"/>
+      <rect x="56" y="24.5" width="14" height="1.5" fill="#3c433c"/>
+    </g>
+
+    <!-- Flat Right Locker Door (86 x 38.5) - no shine -->
+    <g id="lockR">
+      <rect width="86" height="38.5" fill="#656d65" stroke="#3f463f" stroke-width="1"/>
+      <rect x="9" y="13" width="4" height="11" fill="#444b44"/>
+      <rect x="60" y="22" width="15" height="1.5" fill="#3c433c"/>
+      <rect x="60" y="25.5" width="15" height="1.5" fill="#3c433c"/>
+      <rect x="60" y="29" width="15" height="1.5" fill="#3c433c"/>
+    </g>
+  </defs>
+
+  <!-- Main Wall -->
+  <rect x="0" y="6" width="1350" height="222" fill="#4c6551"/>
+
+  <!-- Baseboard & Floor -->
+  <rect x="0" y="221" width="1350" height="7" fill="#114348"/>
+  <rect x="0" y="228" width="1350" height="72" fill="#314c44"/>
+  <g stroke="#ffffff" stroke-width="1" opacity="0.045">
+    <line x1="120" y1="228" x2="88" y2="300"/>
+    <line x1="340" y1="228" x2="320" y2="300"/>
+    <line x1="560" y1="228" x2="552" y2="300"/>
+    <line x1="780" y1="228" x2="784" y2="300"/>
+    <line x1="1000" y1="228" x2="1016" y2="300"/>
+    <line x1="1220" y1="228" x2="1248" y2="300"/>
+  </g>
+
+  <!-- NSI Sign above Door 1 -->
+  <g>
+    <rect x="130" y="48" width="52" height="22" fill="#1a3347"/>
+    <text x="156" y="63" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#c4ccc8" letter-spacing="1.2">NSI</text>
+  </g>
+
+  <!-- Door 1 -->
+  <g>
+    <rect x="90" y="78" width="132" height="150" fill="#114247"/>
+    <rect x="102" y="88" width="108" height="140" fill="#1b565d"/>
+    <rect x="172" y="96" width="26" height="5" fill="#4e5858"/>
+    <rect x="136" y="116" width="40" height="48" fill="#114045"/>
+    <rect x="140" y="120" width="32" height="40" fill="#192123"/>
+    <rect x="112" y="172" width="16" height="3" fill="#5e6868"/>
+  </g>
+
+  <!-- Door 2 -->
+  <g>
+    <rect x="264" y="80" width="114" height="148" fill="#114247"/>
+    <rect x="276" y="90" width="90" height="138" fill="#1b565d"/>
+    <rect x="309" y="98" width="24" height="16" fill="#858d88"/>
+    <rect x="313" y="102" width="16" height="2.5" fill="#6b3838"/>
+    <rect x="305" y="122" width="32" height="48" fill="#114045"/>
+    <rect x="309" y="126" width="24" height="40" fill="#192123"/>
+    <rect x="342" y="170" width="14" height="13" fill="#566060"/>
+    <rect x="344" y="174" width="10" height="3" fill="#323b3c"/>
+  </g>
+
+  <!-- Wall Signs -->
+  <g>
+    <rect x="410" y="104" width="46" height="23" fill="#848c87"/>
+    <rect x="416" y="110" width="34" height="3" fill="#46524e"/>
+    <rect x="422" y="116" width="22" height="2.5" fill="#5b6661"/>
+
+    <rect x="410" y="134" width="46" height="20" fill="#7b837e"/>
+    <rect x="412" y="136" width="42" height="3.5" fill="#385e46"/>
+    <rect x="416" y="143" width="34" height="2.5" fill="#5a635e"/>
+    <rect x="416" y="148" width="28" height="2.5" fill="#5a635e"/>
+  </g>
+
+  <!-- Left Locker Bank (2x4, flat) -->
+  <g>
+    <use href="#lockL" x="524" y="90"/>
+    <use href="#lockL" x="524" y="124.5"/>
+    <use href="#lockL" x="524" y="159"/>
+    <use href="#lockL" x="524" y="193.5"/>
+    <use href="#lockL" x="604" y="90"/>
+    <use href="#lockL" x="604" y="124.5"/>
+    <use href="#lockL" x="604" y="159"/>
+    <use href="#lockL" x="604" y="193.5"/>
+  </g>
+
+  <!-- Center 2-pane sliding window -->
+  <g>
+    <rect x="726" y="58" width="232" height="98" fill="#114247"/>
+    <rect x="722" y="156" width="240" height="4" fill="#154d53"/>
+    <rect x="735" y="67" width="102" height="80" fill="#192123"/>
+    <rect x="847" y="67" width="102" height="80" fill="#192123"/>
+    <rect x="831" y="102" width="2.5" height="10" fill="#495656"/>
+    <rect x="851" y="102" width="2.5" height="10" fill="#495656"/>
+  </g>
+
+  <!-- Right Locker Bank (3x4, flat) -->
+  <g>
+    <use href="#lockR" x="1000" y="74"/>
+    <use href="#lockR" x="1000" y="112.5"/>
+    <use href="#lockR" x="1000" y="151"/>
+    <use href="#lockR" x="1000" y="189.5"/>
+    <use href="#lockR" x="1086" y="74"/>
+    <use href="#lockR" x="1086" y="112.5"/>
+    <use href="#lockR" x="1086" y="151"/>
+    <use href="#lockR" x="1086" y="189.5"/>
+    <use href="#lockR" x="1172" y="74"/>
+    <use href="#lockR" x="1172" y="112.5"/>
+    <use href="#lockR" x="1172" y="151"/>
+    <use href="#lockR" x="1172" y="189.5"/>
+  </g>
+
+  <!-- Top Ceiling Shadow & Lights -->
+  <rect x="0" y="6" width="1350" height="10" fill="#000000" opacity="0.24"/>
+  <rect x="0" y="0" width="1350" height="6" fill="#0b1111"/>
+  <g fill="#535c59">
+    <rect x="108" y="0" width="44" height="4"/>
+    <rect x="388" y="0" width="44" height="4"/>
+    <rect x="668" y="0" width="44" height="4"/>
+    <rect x="948" y="0" width="44" height="4"/>
+    <rect x="1228" y="0" width="44" height="4"/>
+  </g>
+</svg>

@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2600 400" width="2600" height="400">
+  <defs>
+    <!-- Clean cylindrical shading only on vertical guards, like the reference pillars -->
+    <linearGradient id="guardRed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4d0d0d"/>
+      <stop offset="35%" stop-color="#871919"/>
+      <stop offset="75%" stop-color="#701313"/>
+      <stop offset="100%" stop-color="#420a0a"/>
+    </linearGradient>
+    <linearGradient id="guardBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f1c45"/>
+      <stop offset="35%" stop-color="#1f3b85"/>
+      <stop offset="75%" stop-color="#182e6b"/>
+      <stop offset="100%" stop-color="#0b1536"/>
+    </linearGradient>
+    <linearGradient id="guardPurple" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2a1336"/>
+      <stop offset="40%" stop-color="#4a245c"/>
+      <stop offset="100%" stop-color="#210e2b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- WALL SECTIONS (flat solid darker tones) -->
+  <rect x="0" y="0" width="132" height="296" fill="#595d51"/>
+  <rect x="132" y="0" width="1474" height="296" fill="#66695b"/>
+  <rect x="1606" y="0" width="292" height="296" fill="#5c6053"/>
+  <rect x="1898" y="0" width="248" height="296" fill="#636759"/>
+  <rect x="2146" y="0" width="212" height="296" fill="#4c5248"/>
+  <rect x="2358" y="0" width="242" height="296" fill="#575c50"/>
+
+  <!-- Subtle dark shadow strip right under ceiling (like reference) -->
+  <rect x="0" y="6" width="2600" height="20" fill="#000000" opacity="0.22"/>
+
+  <!-- CEILING & FLAT LIGHT TABS -->
+  <rect x="0" y="0" width="2600" height="6" fill="#121614"/>
+  <g fill="#575c5a" stroke="#181c1a" stroke-width="2">
+    <rect x="180" y="0" width="52" height="12"/>
+    <rect x="640" y="0" width="52" height="12"/>
+    <rect x="1110" y="0" width="52" height="12"/>
+    <rect x="1550" y="0" width="52" height="12"/>
+    <rect x="2000" y="0" width="52" height="12"/>
+    <rect x="2420" y="0" width="52" height="12"/>
+  </g>
+
+  <!-- BASEBOARD & FLOOR -->
+  <rect x="0" y="296" width="2600" height="9" fill="#164047"/>
+  <rect x="0" y="305" width="2600" height="95" fill="#3a5248"/>
+  <g stroke="#466156" stroke-width="1.5" opacity="0.55">
+    <line x1="120" y1="400" x2="175" y2="305"/>
+    <line x1="410" y1="400" x2="435" y2="305"/>
+    <line x1="720" y1="400" x2="730" y2="305"/>
+    <line x1="1030" y1="400" x2="1028" y2="305"/>
+    <line x1="1350" y1="400" x2="1336" y2="305"/>
+    <line x1="1680" y1="400" x2="1655" y2="305"/>
+    <line x1="2010" y1="400" x2="1975" y2="305"/>
+    <line x1="2340" y1="400" x2="2298" y2="305"/>
+  </g>
+
+  <!-- LEFT BLUE CORNER GUARD -->
+  <rect x="52" y="156" width="22" height="149" fill="url(#guardBlue)"/>
+
+  <!-- DOUBLE TEAL DOORS (simplified) -->
+  <g>
+    <rect x="260" y="56" width="400" height="249" fill="#153e46"/>
+    <rect x="278" y="74" width="179" height="231" fill="#1f5a65"/>
+    <rect x="463" y="74" width="179" height="231" fill="#1f5a65"/>
+    <!-- Top closers -->
+    <rect x="304" y="78" width="42" height="10" fill="#4f5659"/>
+    <rect x="574" y="78" width="42" height="10" fill="#4f5659"/>
+    <!-- Solid dark windows -->
+    <rect x="334" y="108" width="68" height="90" fill="#1f2325"/>
+    <rect x="518" y="108" width="68" height="90" fill="#1f2325"/>
+    <!-- Flat push plates & handle -->
+    <rect x="298" y="226" width="138" height="26" fill="#5e6568"/>
+    <rect x="484" y="226" width="138" height="26" fill="#5e6568"/>
+    <rect x="470" y="236" width="18" height="6" fill="#70787b"/>
+  </g>
+
+  <!-- 5 SIMPLE FRAMED ARTWORKS -->
+  <g>
+    <!-- 1 -->
+    <rect x="706" y="118" width="76" height="102" fill="#202423"/>
+    <rect x="712" y="128" width="64" height="82" fill="#858882"/>
+    <circle cx="734" cy="166" r="14" fill="#6b6d6a"/>
+    <circle cx="754" cy="176" r="11" fill="#59222e"/>
+
+    <!-- 2 -->
+    <rect x="792" y="116" width="76" height="102" fill="#202423"/>
+    <rect x="798" y="126" width="64" height="82" fill="#858882"/>
+    <circle cx="824" cy="170" r="15" fill="#595c5b"/>
+    <circle cx="844" cy="152" r="8" fill="#59222e"/>
+
+    <!-- 3 -->
+    <rect x="878" y="115" width="76" height="102" fill="#202423"/>
+    <rect x="884" y="125" width="64" height="82" fill="#858882"/>
+    <circle cx="914" cy="172" r="12" fill="#73532d"/>
+    <circle cx="930" cy="148" r="8" fill="#59222e"/>
+
+    <!-- 4 -->
+    <rect x="964" y="114" width="76" height="102" fill="#202423"/>
+    <rect x="970" y="124" width="64" height="82" fill="#858882"/>
+    <circle cx="1002" cy="148" r="12" fill="#59222e"/>
+    <circle cx="1002" cy="182" r="11" fill="#50303a"/>
+
+    <!-- 5 -->
+    <rect x="1050" y="115" width="76" height="102" fill="#202423"/>
+    <rect x="1056" y="125" width="64" height="82" fill="#858882"/>
+    <circle cx="1082" cy="170" r="12" fill="#5c605e"/>
+    <circle cx="1098" cy="152" r="9" fill="#3a282c"/>
+  </g>
+
+  <!-- EMERGENCY SHEETS & FLOOR PLANS (simplified blocks) -->
+  <g>
+    <!-- Left sheet -->
+    <rect x="1194" y="92" width="70" height="92" fill="#828582"/>
+    <rect x="1202" y="102" width="34" height="8" fill="#7a2626"/>
+    <rect x="1202" y="120" width="52" height="6" fill="#5a5e5e"/>
+    <rect x="1202" y="136" width="44" height="6" fill="#5a5e5e"/>
+
+    <!-- Top map -->
+    <rect x="1272" y="78" width="96" height="62" fill="#868a86"/>
+    <rect x="1282" y="88" width="44" height="42" fill="#545c58"/>
+    <rect x="1288" y="94" width="16" height="14" fill="#466857"/>
+    <rect x="1334" y="92" width="24" height="6" fill="#5a5e5e"/>
+
+    <!-- Bottom map -->
+    <rect x="1272" y="148" width="96" height="62" fill="#868a86"/>
+    <rect x="1282" y="158" width="48" height="42" fill="#545c58"/>
+    <rect x="1302" y="176" width="20" height="16" fill="#466857"/>
+    <rect x="1338" y="164" width="20" height="6" fill="#5a5e5e"/>
+
+    <!-- Right sheet -->
+    <rect x="1376" y="86" width="74" height="90" fill="#848784"/>
+    <rect x="1386" y="96" width="54" height="6" fill="#2c4e70"/>
+    <rect x="1386" y="114" width="52" height="6" fill="#5a5e5e"/>
+    <rect x="1386" y="130" width="40" height="6" fill="#5a5e5e"/>
+  </g>
+
+  <!-- EXIT SIGN (simple bars) -->
+  <g transform="translate(1514,138)">
+    <rect width="50" height="66" fill="#848784"/>
+    <rect x="10" y="22" width="30" height="5" fill="#7a2121"/>
+    <rect x="8" y="32" width="34" height="5" fill="#7a2121"/>
+    <rect x="12" y="42" width="26" height="5" fill="#7a2121"/>
+  </g>
+
+  <!-- FIRST RED CORNER GUARD -->
+  <rect x="1604" y="156" width="26" height="149" fill="url(#guardRed)"/>
+
+  <!-- ARTWORK #1 (solid flat circles, no halftone) -->
+  <g transform="translate(1674,90)">
+    <rect width="170" height="170" fill="#838680"/>
+    <circle cx="36" cy="40" r="22" fill="#5c1e2e"/>
+    <circle cx="94" cy="36" r="16" fill="#1b306e"/>
+    <circle cx="144" cy="42" r="10" fill="#852026"/>
+    <circle cx="86" cy="98" r="34" fill="#5c1e2e"/>
+    <circle cx="36" cy="102" r="12" fill="#1b306e"/>
+    <circle cx="138" cy="84" r="8" fill="#1b306e"/>
+    <circle cx="24" cy="144" r="12" fill="#5c1e2e"/>
+    <circle cx="68" cy="144" r="10" fill="#852026"/>
+    <circle cx="134" cy="136" r="17" fill="#8a6f2e"/>
+  </g>
+
+  <!-- SECOND RED CORNER GUARD -->
+  <rect x="1894" y="154" width="24" height="151" fill="url(#guardRed)"/>
+
+  <!-- ARTWORK #2 (solid flat circles, no halftone) -->
+  <g transform="translate(1958,90)">
+    <rect width="150" height="158" fill="#838680"/>
+    <circle cx="46" cy="46" r="30" fill="#85272e"/>
+    <circle cx="94" cy="34" r="12" fill="#823e46"/>
+    <circle cx="120" cy="46" r="13" fill="#85202a"/>
+    <circle cx="116" cy="76" r="9" fill="#8a6f2e"/>
+    <circle cx="38" cy="118" r="21" fill="#1b306e"/>
+    <circle cx="74" cy="98" r="10" fill="#4f295c"/>
+    <circle cx="112" cy="118" r="22" fill="#85272e"/>
+  </g>
+
+  <!-- PURPLE CORNER GUARD -->
+  <rect x="2142" y="156" width="14" height="149" fill="url(#guardPurple)"/>
+
+  <!-- FAR RIGHT HALLWAY SECTION -->
+  <!-- Far single teal door -->
+  <rect x="2180" y="98" width="76" height="207" fill="#153e46"/>
+  <rect x="2188" y="106" width="60" height="199" fill="#1d5661"/>
+  <rect x="2200" y="130" width="36" height="44" fill="#1f2325"/>
+  <rect x="2194" y="216" width="48" height="16" fill="#545b5e"/>
+
+  <!-- Small simple framed sketch -->
+  <rect x="2280" y="128" width="52" height="78" fill="#828580"/>
+  <rect x="2302" y="144" width="8" height="46" fill="#3a3d3c"/>
+
+  <!-- Far blue corner guard -->
+  <rect x="2354" y="160" width="14" height="145" fill="url(#guardBlue)"/>
+
+  <!-- BULLETIN BOARD (flat solid poster blocks like reference) -->
+  <g transform="translate(2384,116)">
+    <rect width="202" height="106" fill="#4e524a" stroke="#363934" stroke-width="3"/>
+    <!-- Banner bar -->
+    <rect x="52" y="6" width="98" height="14" fill="#90938c"/>
+    <rect x="66" y="11" width="70" height="4" fill="#2d302e"/>
+    <!-- Simple poster blocks -->
+    <rect x="10" y="30" width="32" height="30" fill="#6b3e3e"/>
+    <rect x="48" y="30" width="32" height="30" fill="#5c6163"/>
+    <rect x="86" y="30" width="32" height="30" fill="#2f4363"/>
+    <rect x="124" y="30" width="32" height="30" fill="#6e2828"/>
+    <rect x="162" y="30" width="30" height="30" fill="#6b5842"/>
+
+    <rect x="16" y="66" width="40" height="30" fill="#3f525c"/>
+    <rect x="62" y="66" width="40" height="30" fill="#705d44"/>
+    <rect x="108" y="66" width="36" height="30" fill="#2b2e2f"/>
+    <rect x="150" y="66" width="42" height="30" fill="#6e4640"/>
+  </g>
+</svg>

@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 400" width="660" height="400">
+  <defs>
+    <linearGradient id="edgeShadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeShadeR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+    </linearGradient>
+    <!-- Window glass clip paths -->
+    <clipPath id="winClipL">
+      <rect x="345" y="119" width="46" height="64"/>
+    </clipPath>
+    <clipPath id="winClipR">
+      <rect x="469" y="119" width="46" height="64"/>
+    </clipPath>
+  </defs>
+
+  <!-- MAIN WALL -->
+  <rect x="0" y="0" width="660" height="296" fill="#66695b"/>
+  <!-- Edge shadows -->
+  <rect x="0" y="0" width="22" height="296" fill="url(#edgeShadeL)"/>
+  <rect x="638" y="0" width="22" height="296" fill="url(#edgeShadeR)"/>
+  <!-- Dark top shadow band under ceiling -->
+  <rect x="0" y="6" width="660" height="20" fill="#000000" opacity="0.22"/>
+
+  <!-- CEILING & FLAT LIGHT TABS -->
+  <rect x="0" y="0" width="660" height="6" fill="#121614"/>
+  <g fill="#575c5a" stroke="#181c1a" stroke-width="2">
+    <rect x="140" y="0" width="52" height="12"/>
+    <rect x="430" y="0" width="52" height="12"/>
+  </g>
+
+  <!-- BASEBOARD & FLOOR -->
+  <rect x="0" y="296" width="660" height="9" fill="#164047"/>
+  <rect x="0" y="305" width="660" height="95" fill="#3a5248"/>
+  <g stroke="#466156" stroke-width="1.5" opacity="0.55">
+    <line x1="110" y1="400" x2="145" y2="305"/>
+    <line x1="330" y1="400" x2="335" y2="305"/>
+    <line x1="550" y1="400" x2="525" y2="305"/>
+  </g>
+
+  <!-- ==================== LEFT DOORWAY WITH CLOSED HALF-SIZED DOOR ==================== -->
+  <g id="halfDoor">
+    <!-- Dark interior room opening -->
+    <rect x="95" y="76" width="140" height="229" fill="#1e2421"/>
+    <!-- Deeper dark overhang near top -->
+    <rect x="95" y="76" width="140" height="16" fill="#131715"/>
+    <!-- Inner frame edge shadows -->
+    <rect x="95" y="76" width="4" height="118" fill="#141916"/>
+    <rect x="231" y="76" width="4" height="118" fill="#141916"/>
+
+    <!-- Closed half-sized teal door -->
+    <rect x="95" y="194" width="140" height="111" fill="#153e46"/>
+    <rect x="101" y="198" width="128" height="107" fill="#1f5a65"/>
+    <rect x="95" y="194" width="140" height="4" fill="#143a42"/>
+
+    <!-- Doorway crisp edge outline -->
+    <line x1="95" y1="76" x2="235" y2="76" stroke="#2c3029" stroke-width="2"/>
+    <line x1="95" y1="76" x2="95" y2="305" stroke="#2c3029" stroke-width="2"/>
+    <line x1="235" y1="76" x2="235" y2="305" stroke="#2c3029" stroke-width="2"/>
+  </g>
+
+  <!-- ==================== SLENDER RIGHT DOUBLE TEAL DOORS ==================== -->
+  <g id="doubleDoors">
+    <!-- Outer frame -->
+    <rect x="295" y="70" width="270" height="235" fill="#153e46"/>
+    <!-- Tall slender door leaves (121x223 each) -->
+    <rect x="307" y="82" width="121" height="223" fill="#1f5a65"/>
+    <rect x="432" y="82" width="121" height="223" fill="#1f5a65"/>
+    <!-- Center vertical seam -->
+    <rect x="428" y="82" width="4" height="223" fill="#0d292f"/>
+
+    <!-- Flat top door closers -->
+    <rect x="318" y="84" width="32" height="9" fill="#4f5659"/>
+    <rect x="508" y="84" width="32" height="9" fill="#4f5659"/>
+
+    <!-- LEFT WINDOW (teal stairs + vertical brown handrail visible inside) -->
+    <rect x="340" y="114" width="56" height="74" fill="#17454e"/>
+    <g clip-path="url(#winClipL)">
+      <!-- Dim olive-grey stairwell wall behind stairs -->
+      <rect x="345" y="119" width="46" height="64" fill="#52564a"/>
+      <!-- Stairs visible behind glass -->
+      <g>
+        <rect x="362" y="128" width="29" height="4" fill="#315c64"/>
+        <rect x="362" y="132" width="29" height="5" fill="#1a363c"/>
+
+        <rect x="362" y="137" width="29" height="4" fill="#315c64"/>
+        <rect x="362" y="141" width="29" height="5" fill="#1a363c"/>
+
+        <rect x="362" y="146" width="29" height="4" fill="#315c64"/>
+        <rect x="362" y="150" width="29" height="5" fill="#1a363c"/>
+
+        <rect x="362" y="155" width="29" height="4" fill="#315c64"/>
+        <rect x="362" y="159" width="29" height="5" fill="#1a363c"/>
+
+        <rect x="362" y="164" width="29" height="4" fill="#315c64"/>
+        <rect x="362" y="168" width="29" height="6" fill="#1a363c"/>
+
+        <rect x="362" y="174" width="29" height="4" fill="#315c64"/>
+        <rect x="362" y="178" width="29" height="5" fill="#1a363c"/>
+      </g>
+      <!-- Vertical dark brown handrail post in foreground -->
+      <rect x="352" y="119" width="7" height="64" fill="#592a1e"/>
+      <rect x="352" y="119" width="2" height="64" fill="#2d150f"/>
+      <!-- Subtle dark glass tint -->
+      <rect x="345" y="119" width="46" height="64" fill="#0f1517" opacity="0.26"/>
+    </g>
+
+    <!-- RIGHT WINDOW (stairwell wall + diagonal brown handrail visible inside) -->
+    <rect x="464" y="114" width="56" height="74" fill="#17454e"/>
+    <g clip-path="url(#winClipR)">
+      <!-- Dim olive-grey stairwell wall -->
+      <rect x="469" y="119" width="46" height="64" fill="#52564a"/>
+      <!-- Sloped brown handrail -->
+      <line x1="466" y1="136" x2="500" y2="188" stroke="#2d150f" stroke-width="9"/>
+      <line x1="466" y1="135" x2="500" y2="187" stroke="#592a1e" stroke-width="6"/>
+      <!-- Subtle dark glass tint -->
+      <rect x="469" y="119" width="46" height="64" fill="#0f1517" opacity="0.26"/>
+    </g>
+
+    <!-- Flat metallic middle push plates -->
+    <rect x="311" y="210" width="113" height="22" fill="#5e6568"/>
+    <rect x="436" y="210" width="113" height="22" fill="#5e6568"/>
+
+    <!-- Handle lock block & flat lever bar on right door -->
+    <rect x="436" y="210" width="26" height="22" fill="#4f5659"/>
+    <rect x="440" y="219" width="18" height="4" fill="#737b7e"/>
+
+    <!-- Flat metallic bottom kick plates -->
+    <rect x="311" y="286" width="113" height="19" fill="#52595c"/>
+    <rect x="436" y="286" width="113" height="19" fill="#52595c"/>
+  </g>
+</svg>

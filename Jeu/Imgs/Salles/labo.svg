@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 320" width="1800" height="320">
+  <defs>
+    <!-- Moody Dark Wall & Floor Gradients -->
+    <linearGradient id="leftWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38342c"/>
+      <stop offset="10%" stop-color="#4d483d"/>
+      <stop offset="100%" stop-color="#403c32"/>
+    </linearGradient>
+    <linearGradient id="creamWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#403c32"/>
+      <stop offset="10%" stop-color="#5a5447"/>
+      <stop offset="92%" stop-color="#524d40"/>
+      <stop offset="100%" stop-color="#454036"/>
+    </linearGradient>
+    <linearGradient id="blueWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c3247"/>
+      <stop offset="10%" stop-color="#144b66"/>
+      <stop offset="92%" stop-color="#114057"/>
+      <stop offset="100%" stop-color="#0d3346"/>
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b302b"/>
+      <stop offset="20%" stop-color="#233b35"/>
+      <stop offset="100%" stop-color="#1c302b"/>
+    </linearGradient>
+    <linearGradient id="glassGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222d2f"/>
+      <stop offset="100%" stop-color="#141b1d"/>
+    </linearGradient>
+
+    <!-- Subtle Lab Floor Dot Texture -->
+    <pattern id="floorDots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#2d4d44" opacity="0.35"/>
+      <circle cx="9" cy="9" r="1" fill="#2d4d44" opacity="0.35"/>
+    </pattern>
+
+    <!-- AC Vent (70x14) -->
+    <g id="acVent">
+      <rect x="0" y="0" width="70" height="14" fill="#4f5659"/>
+      <rect x="2" y="2" width="31" height="10" fill="#181c1e"/>
+      <rect x="37" y="2" width="31" height="10" fill="#181c1e"/>
+      <line x1="2" y1="5" x2="33" y2="5" stroke="#424a4d" stroke-width="1"/>
+      <line x1="2" y1="8.5" x2="33" y2="8.5" stroke="#424a4d" stroke-width="1"/>
+      <line x1="37" y1="5" x2="68" y2="5" stroke="#424a4d" stroke-width="1"/>
+      <line x1="37" y1="8.5" x2="68" y2="8.5" stroke="#424a4d" stroke-width="1"/>
+    </g>
+
+    <!-- Left Upper Glass Cabinet Unit (42x48) -->
+    <g id="leftUpperCab">
+      <rect x="0" y="0" width="42" height="48" fill="#1d5f66" stroke="#10373b" stroke-width="1"/>
+      <rect x="5" y="5" width="32" height="36" fill="url(#glassGrad)" stroke="#0d2b2e" stroke-width="1"/>
+      <line x1="5" y1="24" x2="37" y2="24" stroke="#2c3a3d" stroke-width="1"/>
+      <rect x="9" y="15" width="6" height="8" fill="#445459" opacity="0.6"/>
+      <rect x="21" y="13" width="7" height="10" fill="#3a494d" opacity="0.55"/>
+      <rect x="11" y="29" width="8" height="11" fill="#3f5054" opacity="0.55"/>
+      <rect x="24" y="31" width="6" height="9" fill="#4a5c61" opacity="0.5"/>
+      <line x1="8" y1="7" x2="8" y2="39" stroke="#768d91" stroke-width="0.8" opacity="0.2"/>
+    </g>
+
+    <!-- Main Upper Glass Cabinet Unit (48x48) -->
+    <g id="upperCab">
+      <rect x="0" y="0" width="48" height="48" fill="#1d5f66" stroke="#10373b" stroke-width="1"/>
+      <rect x="5" y="5" width="38" height="36" fill="url(#glassGrad)" stroke="#0d2b2e" stroke-width="1"/>
+      <line x1="5" y1="24" x2="43" y2="24" stroke="#2c3a3d" stroke-width="1"/>
+      <rect x="10" y="14" width="6" height="9" fill="#46575c" opacity="0.6"/>
+      <polygon points="29,23 32,14 35,14 38,23" fill="#4a5c61" opacity="0.55"/>
+      <rect x="11" y="29" width="7" height="11" fill="#3f5054" opacity="0.55"/>
+      <rect x="27" y="28" width="9" height="12" fill="#36464a" opacity="0.55"/>
+      <line x1="9" y1="7" x2="9" y2="39" stroke="#768d91" stroke-width="0.8" opacity="0.2"/>
+      <rect x="19" y="42.5" width="10" height="2.8" fill="#70787a" opacity="0.5"/>
+    </g>
+
+    <!-- Main Lower Glass Cabinet Bay (58x52) -->
+    <g id="lowerGlassBay">
+      <rect x="0" y="0" width="58" height="52" fill="#1a565e" stroke="#0e2f33" stroke-width="1"/>
+      <rect x="6" y="6" width="46" height="40" fill="url(#glassGrad)" stroke="#0d2a2e" stroke-width="1"/>
+      <line x1="6" y1="26" x2="52" y2="26" stroke="#293638" stroke-width="1"/>
+    </g>
+
+    <!-- Main Lower Solid Cabinet Bay (58x52) -->
+    <g id="lowerSolidBay">
+      <rect x="0" y="0" width="58" height="52" fill="#185057" stroke="#0e2f33" stroke-width="1"/>
+      <line x1="29" y1="0" x2="29" y2="52" stroke="#0e2f33" stroke-width="1"/>
+      <rect x="24" y="10" width="2" height="7" fill="#0d2a2e"/>
+      <rect x="32" y="10" width="2" height="7" fill="#0d2a2e"/>
+    </g>
+  </defs>
+
+  <!-- ==================== WALLS ==================== -->
+  <!-- Subtle thin ceiling band -->
+  <rect x="0" y="0" width="1800" height="10" fill="#2c3032"/>
+  <!-- Left wall section -->
+  <rect x="0" y="10" width="240" height="230" fill="url(#leftWall)"/>
+  <!-- Main cream wall -->
+  <rect x="240" y="10" width="1200" height="230" fill="url(#creamWall)"/>
+  <!-- Blue accent wall -->
+  <rect x="1440" y="10" width="360" height="230" fill="url(#blueWall)"/>
+
+  <!-- Corner vertical shading lines -->
+  <rect x="237" y="10" width="6" height="230" fill="#2b2822" opacity="0.45"/>
+  <rect x="1437" y="10" width="6" height="230" fill="#0b222e" opacity="0.48"/>
+
+  <!-- Subtle top soffit shadow -->
+  <rect x="0" y="10" width="1800" height="10" fill="#000" opacity="0.16"/>
+
+  <!-- ==================== OPEN HALLWAY FLOOR ==================== -->
+  <rect x="0" y="240" width="1800" height="80" fill="url(#floorGrad)"/>
+  <rect x="0" y="240" width="1800" height="80" fill="url(#floorDots)"/>
+  <!-- Subtle angled floor seam lines matching reference style -->
+  <g stroke="#2c4a42" stroke-width="1" opacity="0.5">
+    <line x1="120" y1="240" x2="82" y2="320"/>
+    <line x1="300" y1="240" x2="274" y2="320"/>
+    <line x1="480" y1="240" x2="465" y2="320"/>
+    <line x1="660" y1="240" x2="653" y2="320"/>
+    <line x1="840" y1="240" x2="838" y2="320"/>
+    <line x1="1020" y1="240" x2="1024" y2="320"/>
+    <line x1="1200" y1="240" x2="1212" y2="320"/>
+    <line x1="1380" y1="240" x2="1402" y2="320"/>
+    <line x1="1560" y1="240" x2="1592" y2="320"/>
+    <line x1="1740" y1="240" x2="1782" y2="320"/>
+  </g>
+  <!-- Baseboard -->
+  <rect x="0" y="234" width="1800" height="6" fill="#133136"/>
+
+  <!-- ==================== AC VENTS (ALL ALIGNED ON Y=44) ==================== -->
+  <use href="#acVent" x="466" y="44"/>
+  <use href="#acVent" x="702" y="44"/>
+  <use href="#acVent" x="938" y="44"/>
+  <use href="#acVent" x="1287" y="44"/>
+
+  <!-- ==================== LEFT SECTION (GLOBES, VOLCANO, TALL CABINET) ==================== -->
+  <!-- 4 upper glass cabinets (12..180) -->
+  <use href="#leftUpperCab" x="12" y="106"/>
+  <use href="#leftUpperCab" x="54" y="106"/>
+  <use href="#leftUpperCab" x="96" y="106"/>
+  <use href="#leftUpperCab" x="138" y="106"/>
+
+  <!-- 4 Globes centered above each cabinet door (bases flush at y=106) -->
+  <g>
+    <!-- Globe 1 -->
+    <rect x="27" y="102" width="12" height="4" fill="#2e2b26"/>
+    <line x1="33" y1="96" x2="33" y2="102" stroke="#3f3b34" stroke-width="2"/>
+    <circle cx="33" cy="87" r="10.5" fill="#366278"/>
+    <path d="M27,84 Q32,80 36,85 Q34,91 29,89 Z" fill="#59664f"/>
+    <!-- Globe 2 -->
+    <rect x="69" y="102" width="12" height="4" fill="#2e2b26"/>
+    <line x1="75" y1="96" x2="75" y2="102" stroke="#3f3b34" stroke-width="2"/>
+    <circle cx="75" cy="87" r="10.5" fill="#345d70"/>
+    <path d="M70,84 Q75,81 80,84 Q77,91 71,90 Z" fill="#56634c"/>
+    <!-- Globe 3 -->
+    <rect x="111" y="102" width="12" height="4" fill="#2e2b26"/>
+    <line x1="117" y1="96" x2="117" y2="102" stroke="#3f3b34" stroke-width="2"/>
+    <circle cx="117" cy="87" r="10.5" fill="#38647a"/>
+    <path d="M112,83 Q118,81 122,86 Q117,92 112,89 Z" fill="#5e6b54"/>
+    <!-- Globe 4 -->
+    <rect x="153" y="102" width="12" height="4" fill="#2e2b26"/>
+    <line x1="159" y1="96" x2="159" y2="102" stroke="#3f3b34" stroke-width="2"/>
+    <circle cx="159" cy="87" r="10.5" fill="#31596b"/>
+    <path d="M154,84 Q160,80 164,85 Q161,91 155,89 Z" fill="#55614b"/>
+  </g>
+
+  <!-- Left Lower Counter & Cabinets (6..186, flush y=240) -->
+  <rect x="6" y="184" width="180" height="56" fill="#164b52"/>
+  <rect x="6" y="178" width="180" height="6" fill="#14181a"/>
+  <rect x="6" y="178" width="180" height="1.5" fill="#2b3336"/>
+  <rect x="11" y="188" width="40" height="44" fill="#1a565e" stroke="#0e2f33"/>
+  <rect x="17" y="194" width="28" height="32" fill="url(#glassGrad)"/>
+  <rect x="56" y="188" width="40" height="44" fill="#1a565e" stroke="#0e2f33"/>
+  <rect x="62" y="194" width="28" height="32" fill="url(#glassGrad)"/>
+  <rect x="101" y="188" width="40" height="44" fill="#1a565e" stroke="#0e2f33"/>
+  <rect x="107" y="194" width="28" height="32" fill="url(#glassGrad)"/>
+  <rect x="146" y="188" width="36" height="44" fill="#1a565e" stroke="#0e2f33"/>
+  <rect x="152" y="194" width="24" height="32" fill="url(#glassGrad)"/>
+
+  <!-- Volcano model & boxes flush on counter (y=178) -->
+  <rect x="58" y="174" width="52" height="4" fill="#585f61"/>
+  <polygon points="65,174 80,157 88,157 103,174" fill="#3a312b"/>
+  <polygon points="80,157 88,157 90,163 84,160 79,163" fill="#6e2620"/>
+  <rect x="128" y="166" width="18" height="12" fill="#695c4a"/>
+  <rect x="152" y="163" width="20" height="15" fill="#464d50"/>
+
+  <!-- Tall Storage Cabinet (190..236, aligned to header y=98 and floor y=240) -->
+  <rect x="190" y="98" width="46" height="142" fill="#434a4c"/>
+  <rect x="190" y="98" width="36" height="142" fill="#1d5d65" stroke="#0f3438"/>
+  <rect x="195" y="104" width="26" height="62" fill="url(#glassGrad)" stroke="#0d2c30"/>
+  <line x1="195" y1="126" x2="221" y2="126" stroke="#2c3a3d"/>
+  <line x1="195" y1="146" x2="221" y2="146" stroke="#2c3a3d"/>
+  <rect x="195" y="172" width="26" height="58" fill="url(#glassGrad)" stroke="#0d2c30"/>
+
+  <!-- ==================== ANATOMY & SKELETON TABLE (258..406) ==================== -->
+  <rect x="258" y="182" width="148" height="5" fill="#464b4d"/>
+  <rect x="266" y="187" width="6" height="53" fill="#2a2e30"/>
+  <rect x="392" y="187" width="6" height="53" fill="#2a2e30"/>
+  <!-- Cardboard box under table flush on floor y=240 -->
+  <rect x="278" y="212" width="44" height="28" fill="#59432b"/>
+  <!-- Anatomy torso (flush on table y=182) -->
+  <rect x="302" y="178" width="14" height="4" fill="#3a3d3e"/>
+  <rect x="304" y="154" width="10" height="24" rx="3" fill="#6b3434"/>
+  <circle cx="309" cy="149" r="3.8" fill="#7a6b5a"/>
+  <!-- Mini Skeleton (flush on table y=182) -->
+  <rect x="332" y="179" width="12" height="3" fill="#2d3031"/>
+  <line x1="338" y1="156" x2="338" y2="179" stroke="#857f70" stroke-width="2"/>
+  <circle cx="338" cy="152" r="3" fill="#8c8676"/>
+  <line x1="333" y1="160" x2="343" y2="160" stroke="#857f70" stroke-width="1.3"/>
+  <line x1="334" y1="164" x2="342" y2="164" stroke="#857f70" stroke-width="1.2"/>
+  <line x1="336" y1="170" x2="334" y2="179" stroke="#857f70" stroke-width="1.3"/>
+  <line x1="340" y1="170" x2="342" y2="179" stroke="#857f70" stroke-width="1.3"/>
+  <!-- White carboy jug (flush on table y=182) -->
+  <rect x="372" y="162" width="16" height="20" rx="2" fill="#727a7d"/>
+  <rect x="377" y="158" width="6" height="4" fill="#464d50"/>
+
+  <!-- ==================== MAIN WALL: 12 UPPER CABINETS (432..1008) ==================== -->
+  <use href="#upperCab" x="432" y="106"/>
+  <use href="#upperCab" x="480" y="106"/>
+  <use href="#upperCab" x="528" y="106"/>
+  <use href="#upperCab" x="576" y="106"/>
+  <use href="#upperCab" x="624" y="106"/>
+  <use href="#upperCab" x="672" y="106"/>
+  <use href="#upperCab" x="720" y="106"/>
+  <use href="#upperCab" x="768" y="106"/>
+  <use href="#upperCab" x="816" y="106"/>
+  <use href="#upperCab" x="864" y="106"/>
+  <use href="#upperCab" x="912" y="106"/>
+  <use href="#upperCab" x="960" y="106"/>
+  <!-- Graduated cylinders on top (base flush at y=106) -->
+  <g fill="#738286" opacity="0.45">
+    <rect x="596" y="88" width="4" height="18"/>
+    <rect x="605" y="85" width="4" height="21"/>
+    <rect x="614" y="89" width="4" height="17"/>
+    <rect x="623" y="86" width="4" height="20"/>
+  </g>
+
+  <!-- ==================== MAIN LOWER COUNTER & 12 EVEN BAYS (424..1176) ==================== -->
+  <rect x="424" y="184" width="752" height="56" fill="#154950"/>
+  <rect x="424" y="178" width="752" height="6" fill="#131719"/>
+  <rect x="424" y="178" width="752" height="1.5" fill="#2a3236"/>
+  <!-- 12 evenly spaced 58px bays (gap 4px, x = 430..1170) -->
+  <use href="#lowerGlassBay" x="430" y="188"/>
+  <use href="#lowerGlassBay" x="492" y="188"/>
+  <use href="#lowerSolidBay" x="554" y="188"/>
+  <use href="#lowerGlassBay" x="616" y="188"/>
+  <use href="#lowerSolidBay" x="678" y="188"/>
+  <use href="#lowerGlassBay" x="740" y="188"/>
+  <use href="#lowerGlassBay" x="802" y="188"/>
+  <use href="#lowerSolidBay" x="864" y="188"/>
+  <use href="#lowerGlassBay" x="926" y="188"/>
+  <use href="#lowerSolidBay" x="988" y="188"/>
+  <use href="#lowerSolidBay" x="1050" y="188"/>
+  <use href="#lowerSolidBay" x="1112" y="188"/>
+
+  <!-- Minimal clean countertop items (all bases flush at y=178) -->
+  <rect x="446" y="166" width="12" height="12" fill="#5b6366"/>
+  <rect x="572" y="168" width="38" height="10" fill="#2a3033"/>
+  <circle cx="852" cy="173" r="5" fill="#2b5a80"/>
+  <circle cx="876" cy="172" r="6" fill="#7d6c28"/>
+  <rect x="912" y="160" width="54" height="18" fill="#1f2527" stroke="#111517"/>
+  <rect x="916" y="164" width="21" height="11" fill="#323d40"/>
+  <rect x="941" y="164" width="21" height="11" fill="#323d40"/>
+  <rect x="1052" y="162" width="22" height="16" fill="#636b6e"/>
+  <rect x="1096" y="155" width="48" height="23" fill="#6b4f31"/>
+  <line x1="1096" y1="162" x2="1144" y2="162" stroke="#4d3822" stroke-width="1"/>
+
+  <!-- ==================== SAFETY BOXES, POSTER & RED CART ==================== -->
+  <!-- First Aid Box (Red, aligned inside upper cabinet band y=110..148) -->
+  <rect x="1020" y="110" width="40" height="38" rx="2" fill="#216370" stroke="#113840"/>
+  <rect x="1025" y="116" width="30" height="24" rx="2" fill="#782420"/>
+  <rect x="1037" y="121" width="6" height="14" fill="#9ca3a6"/>
+  <rect x="1033" y="125" width="14" height="6" fill="#9ca3a6"/>
+
+  <!-- Safety Equipment Box (Green) -->
+  <rect x="1066" y="110" width="40" height="38" rx="2" fill="#216370" stroke="#113840"/>
+  <rect x="1071" y="116" width="30" height="24" rx="2" fill="#1e5736"/>
+  <rect x="1083" y="121" width="6" height="14" fill="#9ca3a6"/>
+  <rect x="1079" y="125" width="14" height="6" fill="#9ca3a6"/>
+
+  <!-- Periodic Table Poster (top aligned with door header y=98) -->
+  <rect x="1120" y="98" width="54" height="66" fill="#7c7a70" stroke="#474640"/>
+  <rect x="1123" y="101" width="48" height="7" fill="#324769"/>
+  <rect x="1124" y="112" width="14" height="16" fill="#6b5e2e"/>
+  <rect x="1140" y="112" width="14" height="16" fill="#2f5c3d"/>
+  <rect x="1156" y="112" width="14" height="16" fill="#6e2e2a"/>
+  <rect x="1124" y="132" width="46" height="12" fill="#5e5c4a"/>
+  <rect x="1124" y="148" width="46" height="12" fill="#4f5659"/>
+
+  <!-- Red safety rack/cart (flush on floor y=240) -->
+  <rect x="1192" y="160" width="38" height="8" fill="#751c19"/>
+  <rect x="1194" y="168" width="34" height="20" fill="#591613"/>
+  <rect x="1196" y="188" width="3" height="52" fill="#2d3336"/>
+  <rect x="1223" y="188" width="3" height="52" fill="#2d3336"/>
+  <rect x="1196" y="214" width="30" height="4" fill="#3f464a"/>
+  <line x1="1229" y1="168" x2="1232" y2="208" stroke="#1e5236" stroke-width="3"/>
+
+  <!-- ==================== DOUBLE DOORS & FIRE EXTINGUISHER ==================== -->
+  <!-- Frame (1254..1390, header y=98, floor y=240) -->
+  <rect x="1254" y="98" width="136" height="142" fill="#12464d"/>
+  <!-- Left door (58px) -->
+  <rect x="1262" y="106" width="58" height="134" fill="#226970"/>
+  <rect x="1274" y="124" width="34" height="44" fill="url(#glassGrad)" stroke="#113c40" stroke-width="1.5"/>
+  <line x1="1280" y1="128" x2="1280" y2="164" stroke="#758f94" stroke-width="1" opacity="0.25"/>
+  <!-- Right door (58px) -->
+  <rect x="1324" y="106" width="58" height="134" fill="#226970"/>
+  <rect x="1336" y="124" width="34" height="44" fill="#232c30" stroke="#113c40" stroke-width="1.5"/>
+  <rect x="1340" y="129" width="12" height="15" fill="#3a5970"/>
+  <rect x="1354" y="129" width="12" height="15" fill="#6b502a"/>
+  <rect x="1340" y="146" width="14" height="17" fill="#5e2a3d"/>
+  <rect x="1355" y="146" width="11" height="17" fill="#2e5c42"/>
+  <!-- Push plates & kickplates -->
+  <rect x="1262" y="178" width="58" height="9" fill="#5a6366"/>
+  <rect x="1324" y="178" width="58" height="9" fill="#5a6366"/>
+  <rect x="1312" y="179" width="6" height="7" rx="1" fill="#353b3d"/>
+  <rect x="1262" y="224" width="58" height="16" fill="#4f585c"/>
+  <rect x="1324" y="224" width="58" height="16" fill="#4f585c"/>
+
+  <!-- Notices & Fire Extinguisher -->
+  <rect x="1400" y="106" width="22" height="24" fill="#7c8285" opacity="0.8"/>
+  <rect x="1400" y="136" width="22" height="30" fill="#72787b" opacity="0.75"/>
+  <rect x="1404" y="188" width="14" height="36" rx="4" fill="#751713"/>
+  <rect x="1407" y="182" width="8" height="6" fill="#222629"/>
+  <rect x="1406" y="198" width="10" height="13" fill="#8d9496" opacity="0.45"/>
+  <path d="M1407,184 Q1396,186 1398,214" fill="none" stroke="#181c1e" stroke-width="2"/>
+
+  <!-- ==================== BLUE ACCENT WALL ==================== -->
+  <!-- Side room doorway (aligned to header y=98 and floor y=240) -->
+  <rect x="1464" y="98" width="66" height="142" fill="#0c3c47"/>
+  <rect x="1472" y="106" width="50" height="134" fill="#09161c"/>
+  <rect x="1472" y="106" width="14" height="134" fill="#12272e"/>
+
+  <!-- Wall notices & safety signs -->
+  <rect x="1544" y="76" width="26" height="32" fill="#7a848c" opacity="0.85"/>
+  <rect x="1576" y="76" width="26" height="32" fill="#7e888f" opacity="0.85"/>
+  <rect x="1608" y="82" width="22" height="26" fill="#1e5e3a" stroke="#85948c" stroke-width="1"/>
+  <circle cx="1619" cy="91" r="2.8" fill="#9eb0a5"/>
+  <line x1="1619" y1="94" x2="1619" y2="103" stroke="#9eb0a5" stroke-width="1.8"/>
+
+  <!-- Top Safety Shower Sign (aligned near AC vent line y=44) -->
+  <rect x="1680" y="40" width="62" height="32" rx="2" fill="#1c5936" stroke="#88968e" stroke-width="1"/>
+  <line x1="1688" y1="50" x2="1714" y2="50" stroke="#a0b0a6" stroke-width="2"/>
+  <line x1="1688" y1="56" x2="1716" y2="56" stroke="#a0b0a6" stroke-width="1.5"/>
+  <line x1="1688" y1="62" x2="1710" y2="62" stroke="#a0b0a6" stroke-width="1.5"/>
+  <circle cx="1727" cy="52" r="3" fill="#a0b0a6"/>
+  <path d="M1722,64 L1727,56 L1732,64" fill="none" stroke="#a0b0a6" stroke-width="1.6"/>
+
+  <!-- Red Emergency Safety Shower Pipe -->
+  <path d="M1638,108 L1638,44 L1564,44 L1564,58" fill="none" stroke="#7f1b17" stroke-width="4.5" stroke-linejoin="round"/>
+  <polygon points="1556,62 1572,62 1568,54 1560,54" fill="#171b1d"/>
+
+  <!-- Whiteboard on Stand (legs flush on floor y=240) -->
+  <rect x="1566" y="198" width="5" height="42" fill="#15191c"/>
+  <rect x="1725" y="198" width="5" height="42" fill="#15191c"/>
+  <rect x="1554" y="108" width="188" height="90" fill="#32393d"/>
+  <rect x="1559" y="113" width="178" height="80" fill="#7d878e"/>
+  <rect x="1554" y="194" width="188" height="6" fill="#15191c"/>
+  <rect x="1674" y="182" width="6" height="12" rx="1" fill="#8b9499"/>
+  <rect x="1600" y="191" width="18" height="3" fill="#6e1b19"/>
+
+  <!-- Rolling Blue Cart (wheels aligned flush on floor y=240) -->
+  <rect x="1560" y="239" width="176" height="3" fill="#0d1e1a" opacity="0.45"/>
+  <path d="M1562,206 L1562,196 L1576,196 L1576,206" fill="none" stroke="#184382" stroke-width="2.5"/>
+  <rect x="1564" y="206" width="4" height="30" fill="#113161"/>
+  <rect x="1728" y="206" width="4" height="30" fill="#113161"/>
+  <rect x="1562" y="206" width="172" height="6" fill="#1b4d96"/>
+  <rect x="1562" y="228" width="172" height="6" fill="#163e78"/>
+  <circle cx="1570" cy="237.5" r="3" fill="#14181a"/>
+  <circle cx="1726" cy="237.5" r="3" fill="#14181a"/>
+
+  <!-- Subtle bottom edge shadow -->
+  <rect x="0" y="313" width="1800" height="7" fill="#000" opacity="0.22"/>
+</svg>
